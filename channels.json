@@ -8,7 +8,7 @@
     "country": "EG",
     "language": "ar",
     "stream": {
-      "url": "https://hls-harbor-livepush.akamaized.net/live_cdn/nsqIStpj8PaG-Ev/emcQJ0pGpremocy/index.m3u8",
+      "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
       "type": "hls",
       "headers": {},
       "drm": {
