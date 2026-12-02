@@ -1,0 +1,17 @@
+[
+  {
+    "id": "news",
+    "name": "الأخبار",
+    "image": "images/categories/news.png"
+  },
+  {
+    "id": "sports",
+    "name": "الرياضة",
+    "image": "images/categories/sports.png"
+  },
+  {
+    "id": "entertainment",
+    "name": "الترفيه",
+    "image": "images/categories/entertainment.png"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "name": "AIPTV Public Database",
+  "default_language": "ar",
+  "epg_timezone": "UTC"
+}

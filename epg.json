@@ -1,0 +1,9 @@
+[
+  {
+    "channel_id": "demo_news",
+    "title": "Sample program",
+    "start": "2026-12-02T18:00:00Z",
+    "end": "2026-12-02T19:00:00Z",
+    "description": "Example EPG item; replace with schedule data."
+  }
+]

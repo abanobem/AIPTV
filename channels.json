@@ -1,0 +1,35 @@
+[
+  {
+    "id": "demo_news",
+    "name": "Demo News (sample)",
+    "category_id": "news",
+    "logo": "images/channels/demo-news.png",
+    "description": "Sample record; replace with a stream you are authorized to use.",
+    "country": "EG",
+    "language": "ar",
+    "stream": {
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "type": "hls",
+      "headers": {},
+      "drm": {
+        "enabled": false,
+        "type": "none"
+      }
+    }
+  },
+  {
+    "id": "demo_dash",
+    "name": "Demo DASH (sample)",
+    "category_id": "sports",
+    "description": "Sample DASH record.",
+    "stream": {
+      "url": "https://dash.akamaized.net/akamai/bbb_30fps/bbb_30fps.mpd",
+      "type": "dash",
+      "headers": {},
+      "drm": {
+        "enabled": false,
+        "type": "none"
+      }
+    }
+  }
+]
